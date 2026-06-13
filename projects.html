@@ -1,0 +1,149 @@
+<!-- Use the projects.html code you provided -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Pratiksha Ankali - Accessible web development projects including portfolio websites, accessibility tools, and semantic HTML components">
+    <meta name="author" content="Pratiksha Ankali">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects - Pratiksha Ankali">
+    <meta property="og:description" content="View my web development projects">
+    <meta property="og:url" content="https://pratikshaankali.dev/projects">
+    <link rel="canonical" href="https://pratikshaankali.dev/projects">
+    <title>Projects - Pratiksha Ankali | Web Development Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="Pratiksha Ankali - Home">
+                <span class="logo-text">PA</span>
+            </a>
+            
+            <nav role="navigation" aria-label="Main navigation">
+                <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu" id="menu-toggle">
+                    <span class="menu-icon" aria-hidden="true">☰</span>
+                </button>
+                
+                <ul id="main-nav" class="nav-list" role="menubar">
+                    <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                    <li role="none"><a href="about.html" role="menuitem">About</a></li>
+                    <li role="none"><a href="projects.html" role="menuitem" aria-current="page">Projects</a></li>
+                    <li role="none"><a href="skills.html" role="menuitem">Skills</a></li>
+                    <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="projects-hero" aria-labelledby="projects-title">
+            <h1 id="projects-title">My Projects</h1>
+            <p class="projects-subtitle">Accessible, semantic, and user-friendly web development projects</p>
+        </section>
+
+        <section class="projects-list" aria-labelledby="featured-title">
+            <h2 id="featured-title">Featured Projects</h2>
+            
+            <article class="project-full" aria-labelledby="project1-title">
+                <div class="project-info">
+                    <h3 id="project1-title">Accessible Portfolio Website</h3>
+                    <p class="project-description">
+                        A multi-page personal portfolio website built with semantic HTML5 standards and 
+                        WCAG accessibility guidelines. Scores 100 on Lighthouse Accessibility and SEO audits.
+                    </p>
+                    <ul class="project-tech" aria-label="Technologies used">
+                        <li>Semantic HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript ES6+</li>
+                        <li>WCAG 2.1 AA</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary" aria-label="ViewAccessible Portfolio Website on GitHub">View Project</a>
+                        <a href="#" class="btn btn-secondary" aria-label="View source code on GitHub">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-full" aria-labelledby="project2-title">
+                <div class="project-info">
+                    <h3 id="project2-title">Web Accessibility Tools</h3>
+                    <p class="project-description">
+                        JavaScript library providing utilities for testing and improving website accessibility. 
+                        Includes contrast checkers, ARIA validation, and keyboard navigation testing.
+                    </p>
+                    <ul class="project-tech" aria-label="Technologies used">
+                        <li>JavaScript ES6+</li>
+                        <li>Web API</li>
+                        <li>ARIA Standards</li>
+                        <li>WCAG Guidelines</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary">View Project</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-full" aria-labelledby="project3-title">
+                <div class="project-info">
+                    <h3 id="project3-title">Semantic HTML Components</h3>
+                    <p class="project-description">
+                        Reusable component library following HTML5 best practices. Each component is 
+                        built with proper semantic tags and includes ARIA attributes for accessibility.
+                    </p>
+                    <ul class="project-tech" aria-label="Technologies used">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>ARIA Roles</li>
+                        <li>Component Architecture</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary">View Project</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Pratiksha Ankali</h3>
+                <p>Software Developer | Accessibility Advocate</p>
+                <p class="footer-location">📍 Ichalkaranji, Maharashtra, India</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul class="social-links" role="list">
+                    <li role="listitem"><a href="https://github.com/pratikshaankali" aria-label="GitHub" rel="noopener noreferrer">📦 GitHub</a></li>
+                    <li role="listitem"><a href="https://linkedin.com/in/pratikshaankali" aria-label="LinkedIn" rel="noopener noreferrer">💼 LinkedIn</a></li>
+                    <li role="listitem"><a href="mailto:pratiksha@ankali.dev" aria-label="Email">✉️ Email</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pratiksha Ankali. Built with semantic HTML5 & accessibility in mind.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
